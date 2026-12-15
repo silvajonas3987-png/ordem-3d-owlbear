@@ -1,12 +1,13 @@
+
 {
   "name": "Ordem 3D",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "manifest_version": 1,
   "description": "Ambiente tridimensional experimental para mesas de Ordem Paranormal.",
   "action": {
     "title": "Ordem 3D",
-    "icon": "/icon.svg",
-    "popover": "/",
+    "icon": "https://silvajonas3987-png.github.io/ordem-3d-owlbear/icon.svg",
+    "popover": "https://silvajonas3987-png.github.io/ordem-3d-owlbear/",
     "height": 760,
     "width": 1100
   }
