@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090b10" />
+    <title>Ordem 3D</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="brand"><span class="sigil">O</span><div><strong>ORDEM 3D</strong><small>AMBIENTE TÁTICO PARANORMAL</small></div></div>
+        <div class="status"><span id="connection-dot"></span><span id="connection-label">Modo demonstração</span></div>
+      </header>
+      <main>
+        <section class="viewport-wrap">
+          <div id="viewport" aria-label="Cena 3D interativa"></div>
+          <div class="scene-label"><span class="live-dot"></span> CENA 01 · INSTALAÇÃO ABANDONADA</div>
+          <div class="hint">ISOMÉTRICO · Arraste para girar · Scroll para zoom · WASD para mover · Clique para selecionar</div>
+          <div class="view-controls"><button id="reset-camera" title="Centralizar câmera">◎</button><button id="toggle-grid" title="Alternar grade">▦</button></div>
+        </section>
+        <aside class="sidebar">
+          <section class="panel"><div class="panel-title">CENA ATUAL <span>ISOMÉTRICA</span></div><div class="scene-card"><div class="scene-thumb">◈</div><div><strong>Complexo de Pesquisa</strong><small>Setor subterrâneo · Nível 02</small></div></div></section>
+          <section class="panel"><div class="panel-title">ENTIDADES <span id="entity-count">2</span></div><div id="entity-list" class="entity-list"></div><button id="add-agent" class="secondary full">＋ Adicionar agente de teste</button><button id="import-model" class="secondary full">＋ Importar miniatura GLB/GLTF</button><input id="model-file" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" hidden/></section>
+          <section class="panel"><div class="panel-title">CONTROLES DO MESTRE</div><div class="control-row"><label for="ambient-light">Iluminação ambiente</label><output id="light-value">45%</output></div><input id="ambient-light" type="range" min="10" max="100" value="45"/><div class="control-row"><label for="fog-toggle">Névoa paranormal</label><input id="fog-toggle" type="checkbox" checked/></div><div class="control-row"><label for="door-toggle">Porta de contenção</label><button id="door-toggle" class="toggle">Fechada</button></div></section>
+          <section class="panel"><div class="panel-title">COMBATE <span>PROTÓTIPO</span></div><div class="initiative-row"><span class="initiative-number">1</span><div><strong>Agente — Operador</strong><small>PV 41 · SAN 60</small></div><b>18</b></div><div class="initiative-row muted"><span class="initiative-number">2</span><div><strong>Entidade desconhecida</strong><small>PV ocultos</small></div><b>12</b></div><button class="primary full" id="next-turn">Próximo turno →</button></section>
+          <footer>ORDEM 3D · PROTÓTIPO ISOMÉTRICO 0.2</footer>
+        </aside>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
